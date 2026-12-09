@@ -1,0 +1,6 @@
+customtkinter
+reportlab
+pillow
+pyinstaller
+PySide6
+reportlab
